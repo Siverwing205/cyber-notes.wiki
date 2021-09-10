@@ -1,8 +1,4 @@
 [[Lab #0]]
-We learned who to log in remotely to your computer at skiff annex
-we learn the commands scl to clear the command prompt and ipconfig which shows ip address 
-*incident reports #0 
-  none 
 
 [[lab #1]]
  in lab two we learned what the different type of date types decal hexadecimal ascii.
